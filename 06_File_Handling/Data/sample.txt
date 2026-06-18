@@ -1,0 +1,11 @@
+Welcome to Python File Handling!
+This is a sample text file.
+We will learn how to read, write, and append files.
+
+Python makes file handling very easy.
+Here are some facts:
+- Python can read text files, CSV files, JSON files, and more.
+- Always close files after using them.
+- Using 'with' statement is the best practice.
+
+Happy Learning!

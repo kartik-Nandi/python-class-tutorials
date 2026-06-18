@@ -1,0 +1,7 @@
+Student Records
+==============================
+Name       Age   Grade
+--------------------
+Rakib     20    A    
+Pahar        22    A+   
+Rikari   19    B    
